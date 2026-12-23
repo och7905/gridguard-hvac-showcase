@@ -1,12 +1,13 @@
 > **안내:** 본 저장소는 **GridGuard HVAC**의 주요 기능과 실행 화면을 소개하기 위한 **쇼케이스(Showcase) 저장소**입니다. 실제 전체 코드는 별도의 비공개 저장소에서 관리하고 있습니다.
 
 <img width="480" alt="GridGuard HVAC" src="https://github.com/user-attachments/assets/5edbb14c-0930-45e5-9c7b-0c53a0b9b6a3" />
+
+> **수동 전원·중앙 온도 제한 캠퍼스 환경용 공간 등급별 HVAC 시뮬레이터 및 가드레일 최적화**
+
 ![Status](https://img.shields.io/badge/status-Phase%201~6%20complete-10b981)
 ![Tests](https://img.shields.io/badge/unittest-41%2F41%20passed-0284c7)
 ![Assumption](https://img.shields.io/badge/data-is__assumption%3Dtrue-f59e0b)
 ![Runtime](https://img.shields.io/badge/runtime-Python%20stdlib%20ready-64748b)
-
-> **수동 전원·중앙 온도 제한 캠퍼스 환경용 공간 등급별 HVAC 시뮬레이터 및 가드레일 최적화**
 
 > **⚠️ 투명성 고지 (`is_assumption: true`)**  
 > 본 저장소의 모든 전력(kWh), 시간대별 요금(TOU), 피크(kW), 탄소 배출량(kgCO2eq) 수치는 실제 캠퍼스 계측값이 아닌 **시뮬레이션 비교용 가정치**입니다. 실설비 적용 전에는 `configs/*.example.json`을 실제 건물 제원으로 교체하고 모의 관제(Shadow Mode)로 검증해야 합니다.
