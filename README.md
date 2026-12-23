@@ -2,7 +2,7 @@
 
 > **안내:** 본 저장소는 **GridGuard HVAC**의 주요 기능과 실행 화면을 소개하기 위한 **쇼케이스(Showcase) 저장소**입니다. 실제 전체 코드는 별도의 비공개 저장소에서 관리하고 있습니다.
 
-<img width="1224" height="200" alt="08_pixel_tier_badge_animated" src="https://github.com/user-attachments/assets/5edbb14c-0930-45e5-9c7b-0c53a0b9b6a3" />
+<img width="480" alt="GridGuard HVAC" src="https://github.com/user-attachments/assets/5edbb14c-0930-45e5-9c7b-0c53a0b9b6a3" />
 
 > **수동 전원·중앙 온도 제한 캠퍼스 환경용 공간 등급별 HVAC 시뮬레이터 및 가드레일 최적화**
 
