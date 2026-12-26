@@ -8,6 +8,7 @@
 ![Tests](https://img.shields.io/badge/unittest-41%2F41%20passed-0284c7)
 ![Assumption](https://img.shields.io/badge/data-is__assumption%3Dtrue-f59e0b)
 ![Runtime](https://img.shields.io/badge/runtime-Python%20stdlib%20ready-64748b)
+[![License](https://img.shields.io/badge/license-MIT-3b82f6)](LICENSE)
 
 > **⚠️ 투명성 고지 (`is_assumption: true`)**  
 > 본 저장소의 모든 전력(kWh), 시간대별 요금(TOU), 피크(kW), 탄소 배출량(kgCO2eq) 수치는 실제 캠퍼스 계측값이 아닌 **시뮬레이션 비교용 가정치**입니다. 실설비 적용 전에는 `configs/*.example.json`을 실제 건물 제원으로 교체하고 모의 관제(Shadow Mode)로 검증해야 합니다.
@@ -252,3 +253,9 @@ uvicorn api.main:create_app --factory --reload --port 8000
 
 ### ④ 비상 복귀(원래대로) 경고 배너 & 가드레일 감사 로그 (384건)
 ![비상 복귀 및 가드레일 감사 로그](docs/screenshots/04_killswitch_audit.png)
+
+---
+
+## 9. 라이선스
+
+본 프로젝트는 [MIT License](LICENSE)를 따릅니다.
